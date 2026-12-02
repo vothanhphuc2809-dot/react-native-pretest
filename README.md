@@ -4,7 +4,7 @@
 
 - Mã sinh viên: CDCNTT18A22
 - Lớp: CDCNTT18A
-- Mã đề: E1
+- Mã đề: E1-A
 - Tên ứng dụng: Ghi nhớ nhanh
 
 ## 2. Hướng dẫn chạy ứng dụng
