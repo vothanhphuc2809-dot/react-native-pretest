@@ -14,7 +14,6 @@ export default function App() {
     const [input, setInput] = useState('');
     const [saved, setSaved] = useState('Chưa lưu nội dung');
 
-    // Xử lý nút Lưu
     const handleSave = () => {
         const content = input.trim();
 
@@ -26,7 +25,6 @@ export default function App() {
         Keyboard.dismiss();
     };
 
-    // Xử lý nút Xóa
     const handleClear = () => {
         setInput('');
         setSaved('Chưa lưu nội dung');
